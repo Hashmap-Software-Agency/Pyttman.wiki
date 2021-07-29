@@ -1,1 +1,0 @@
-This page will contain a quickstart guide for how to get started with Pyttman.
