@@ -1,1 +1,4 @@
-This is a custom sidebar
+
+**Documentation**
+
+[Client API](https://github.com/dotchetter/Pyttman/wiki/Clients)
