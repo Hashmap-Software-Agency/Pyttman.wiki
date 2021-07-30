@@ -1,6 +1,6 @@
 
 
-# Client support and API
+## Client support and API
 
 Pyttman enables you as a developer to write a digital assistant / chatbot without re-inventing the wheel every time you want to extend its functionality or develop another bot for a different use case, and also to use your app with different platforms without re-writing your app for each one.
 A part of this is the Client support in Pyttman.
