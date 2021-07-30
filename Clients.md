@@ -10,9 +10,9 @@ A part of this is the Client support in Pyttman.
 When you communicate with your chatbot, you're doing it through some kind of platform. 
 It could be anything from a website chat component, a platform such as Discord or Telegram - it may even be a plain console window. 
 
-On your chatbot's side, these platforms integrate with your Pyttman app through **clients**. One client for each plattform is the idea.
+On your chatbot's side, these platforms integrate with your Pyttman app through **clients**. One client for each platform is the idea.
 
-Since plattforms use different schemas of their API's and not all interfaces look the same, Pyttman comes with an interface of the `BaseClient` client class. 
+Since platforms use different schemas of their API's and not all interfaces look the same, Pyttman comes with an interface of the `BaseClient` client class. 
 
 The `BaseClient` class ensures that all clients used with Pyttman conform to a minimal standard of properties and methods. 
 
