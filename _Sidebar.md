@@ -2,6 +2,7 @@ Welcome to the Pyttman Wiki! Here you'll find all available documentation and tu
 
 ***
 **Pyttman 1.1.4 Documentation**
+
 [Client API](https://github.com/dotchetter/Pyttman/wiki/Clients)
 ***
 
