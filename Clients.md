@@ -10,9 +10,9 @@ A part of this is the Client support in Pyttman.
 When you communicate with your chatbot, you're doing it through some kind of platform. 
 It could be anything from a website chat component, a platform such as Discord or Telegram - it may even be a plain console window. 
 
-On your chatbot's side, these platforms integrate with your Pyttman app through **clients**. One client for each platform is the idea.
+On your chatbot's side, these platforms integrate with your Pyttman app through **clients**. One client for each plattform is the idea.
 
-Since platforms use different schemas of their API's and not all interfaces look the same, Pyttman comes with an interface of the `BaseClient` client class. 
+Since plattforms use different schemas of their API's and not all interfaces look the same, Pyttman comes with an interface of the `BaseClient` client class. 
 
 The `BaseClient` class ensures that all clients used with Pyttman conform to a minimal standard of properties and methods. 
 
@@ -51,7 +51,7 @@ Pyttman 1.1.4 comes pre-packaged with **two** clients:
 
 * **run_client(self)**
 
-```
+```python
     Starts the main method for the client, opening
     a session to the front end with which it is
     associated with.
@@ -85,17 +85,21 @@ Pyttman 1.1.4 comes pre-packaged with **two** clients:
 
 * **run_client(self)**
 
-      Starts the main method for the client, opening
-      a session to the front end with which it is
-      associated with.
-      :return: None
+  ```python
+  Starts the main method for the client, opening
+  a session to the front end with which it is
+  associated with.
+  :return: None
+  ```
 
 * **publish(reply: Reply)**
 
-      Publish a message to the user.
-      
-      :param reply: Reply object
-      :return: None
+  ```python
+  Publish a message to the user.
+  
+  :param reply: Reply object
+  :return: None
+  ```
 
 
 
@@ -151,21 +155,27 @@ CLIENTS = [
 
 * **on_message(self)**
 
-  	Overloads on_message in discord.Client().The
-  	method is called implicitly whenever an incoming
-  	message over the discord interface is intercepted.
-  	All messages are parsed, thus it's a good idea to
-  	verify that the author is not self to prevent endless
-  	loops.
-  	:param message: discord.Message
-  	:return: None
+  ```py
+  Overloads on_message in discord.Client().The
+  method is called implicitly whenever an incoming
+  message over the discord interface is intercepted.
+  All messages are parsed, thus it's a good idea to
+  verify that the author is not self to prevent endless
+  loops.
+  :param message: discord.Message
+  :return: None
+  ```
+
+  
 
 * **run_client(self)**
 
-      Starts the main method for the client, opening
-      a session to the front end with which it is
-      associated with.
-      :return: None
+  ```python
+  Starts the main method for the client, opening
+  a session to the front end with which it is
+  associated with.
+  :return: None
+  ```
 
 
 
