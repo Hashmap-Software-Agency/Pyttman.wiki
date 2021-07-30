@@ -51,7 +51,7 @@ Pyttman 1.1.4 comes pre-packaged with **two** clients:
 
 * **run_client(self)**
 
-```python
+```
     Starts the main method for the client, opening
     a session to the front end with which it is
     associated with.
@@ -85,7 +85,7 @@ Pyttman 1.1.4 comes pre-packaged with **two** clients:
 
 * **run_client(self)**
 
-  ```python
+  ```
   Starts the main method for the client, opening
   a session to the front end with which it is
   associated with.
@@ -94,7 +94,7 @@ Pyttman 1.1.4 comes pre-packaged with **two** clients:
 
 * **publish(reply: Reply)**
 
-  ```python
+  ```
   Publish a message to the user.
   
   :param reply: Reply object
@@ -105,7 +105,7 @@ Pyttman 1.1.4 comes pre-packaged with **two** clients:
 
 **How to use with settings.py in a Pyttman app**
 
-```py
+```python
 # settings.py
 
 CLIENTS = [
@@ -155,7 +155,7 @@ CLIENTS = [
 
 * **on_message(self)**
 
-  ```py
+  ```
   Overloads on_message in discord.Client().The
   method is called implicitly whenever an incoming
   message over the discord interface is intercepted.
@@ -170,7 +170,7 @@ CLIENTS = [
 
 * **run_client(self)**
 
-  ```python
+  ```
   Starts the main method for the client, opening
   a session to the front end with which it is
   associated with.
@@ -195,7 +195,7 @@ CLIENTS = [
 
 
 
-```py
+```python
 # settings.py
 
 CLIENTS = [
