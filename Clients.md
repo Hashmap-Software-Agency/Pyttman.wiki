@@ -26,14 +26,11 @@ Pyttman 1.1.4 comes pre-packaged with **two** clients:
 
 
 
-
-
-
 ***
 
 
 
-## BaseClient
+## [BaseClient](https://github.com/dotchetter/Pyttman/blob/e59f29e9b4ac948ba473011044d656639caf5abd/pyttman/clients/builtin/base.py#L27)
 
 `BaseClient(*args, message_router: AbstractMessageRouter, **kwargs)`
 
@@ -66,10 +63,10 @@ Pyttman 1.1.4 comes pre-packaged with **two** clients:
 
 
 
-## CliClient(BaseClient)
+## [CliClient(BaseClient)](https://github.com/dotchetter/Pyttman/blob/e59f29e9b4ac948ba473011044d656639caf5abd/pyttman/clients/builtin/cli.py#L6)
+
 
 `CliClient(*args, message_router: AbstractMessageRouter, **kwargs)`
-
 > The CliClient class is the most basic client class. 
 > It will run in the terminal window where the app is started, and show a simple command line interface in which you can write commands to your Pyttman app. 
 
@@ -123,7 +120,7 @@ CLIENTS = [
 
 
 
-## DiscordClient(BaseClient)
+## [DiscordClient(BaseClient)](https://github.com/dotchetter/Pyttman/blob/e59f29e9b4ac948ba473011044d656639caf5abd/pyttman/clients/community/discord/client.py#L66)
 
 `DiscordClient(*args, message_router: AbstractMessageRouter, **kwargs)`
 
