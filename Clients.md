@@ -21,7 +21,7 @@ The `BaseClient` class ensures that all clients used with Pyttman conform to a m
 
 Pyttman 1.1.4 comes pre-packaged with **two** clients: 
 
-* [CLIClient](https://github.com/dotchetter/Pyttman/wiki/Clients#cliclient) ( CommandLineInterfaceClient ) - chat with your Pyttman app in a terminal window
+* [CLIClient](https://github.com/dotchetter/Pyttman/wiki/Clients#cliclientbaseclient) ( CommandLineInterfaceClient ) - chat with your Pyttman app in a terminal window
 * [DiscordClient](https://github.com/dotchetter/Pyttman/wiki/Clients#discordclient) - Host your Pyttman app as a Discord chatbot 
 
 
@@ -123,7 +123,7 @@ CLIENTS = [
 
 
 
-## DiscordClient
+## DiscordClient(BaseClient)
 
 `DiscordClient(*args, message_router: AbstractMessageRouter, **kwargs)`
 
