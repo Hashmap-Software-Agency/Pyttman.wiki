@@ -200,8 +200,8 @@ CLIENTS = [
 		"module": "pyttman.clients.community.discord.client.DiscordClient",
 		"token": "TOKEN-FROM-DISCORD-DEV-PORTAL",
 		"guild": "GUILD-ID-FOR-YOUR-DISCORD-SERVER",
-                "message_startswith": "!",                        # This is optional.
-                "message_endswith": "?"                           # This is optional.
+                "message_startswith": "!",                # This is optional.
+                "message_endswith": "?"                   # This is optional.
 	}
 ]
 ```
