@@ -2,6 +2,10 @@ Welcome to the Pyttman Wiki! Here you'll find all available documentation and tu
 
 
 ***
+Get started
+* [Installation](https://github.com/dotchetter/Pyttman/wiki/Installation)
+
+***
 **Documentation**
 * [Home](https://github.com/dotchetter/Pyttman/wiki)
 * [Client API](https://github.com/dotchetter/Pyttman/wiki/Clients)
