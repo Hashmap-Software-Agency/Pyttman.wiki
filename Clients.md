@@ -200,7 +200,7 @@ CLIENTS = [
 
 CLIENTS = [
 	{
-		"module": "pyttman.clients.community.discord.DiscordClient",
+		"module": "pyttman.clients.community.discord.client.DiscordClient",
 		"token": "TOKEN-FROM-DISCORD-DEV-PORTAL",
 		"guild": "GUILD-ID-FOR-YOUR-DISCORD-SERVER"
 	}
