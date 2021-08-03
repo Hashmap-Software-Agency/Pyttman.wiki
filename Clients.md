@@ -63,7 +63,7 @@ Pyttman 1.1.4 comes pre-packaged with **two** clients:
 
 
 
-## [CliClient(BaseClient)](https://github.com/dotchetter/Pyttman/blob/e59f29e9b4ac948ba473011044d656639caf5abd/pyttman/clients/builtin/cli.py#L6)
+## [CliClient](https://github.com/dotchetter/Pyttman/blob/e59f29e9b4ac948ba473011044d656639caf5abd/pyttman/clients/builtin/cli.py#L6)
 
 
 `CliClient(*args, message_router: AbstractMessageRouter, **kwargs)`
@@ -120,7 +120,7 @@ CLIENTS = [
 
 
 
-## [DiscordClient(BaseClient)](https://github.com/dotchetter/Pyttman/blob/e59f29e9b4ac948ba473011044d656639caf5abd/pyttman/clients/community/discord/client.py#L66)
+## [DiscordClient](https://github.com/dotchetter/Pyttman/blob/e59f29e9b4ac948ba473011044d656639caf5abd/pyttman/clients/community/discord/client.py#L66)
 
 `DiscordClient(*args, message_router: AbstractMessageRouter, **kwargs)`
 
