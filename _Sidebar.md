@@ -1,5 +1,5 @@
 Welcome to the Pyttman Wiki! Here you'll find all available documentation and tutorials for Pyttman.
-
+* [Home](https://github.com/dotchetter/Pyttman/wiki)
 
 ***
 Get started
@@ -7,7 +7,7 @@ Get started
 
 ***
 **Documentation**
-* [Home](https://github.com/dotchetter/Pyttman/wiki)
+
 * [Client API](https://github.com/dotchetter/Pyttman/wiki/Clients)
 ***
 
