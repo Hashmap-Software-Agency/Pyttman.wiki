@@ -8,6 +8,6 @@ Installing Pyttman is done with the PIP package manager.
 
 1. Install it using pip: `pip install pyttman`
 2. Navigate to the directory where you want to develop your Pyttman app
-3. Start a project using the command `pyttman-cli newapp <app_name>`
-4. You now have a template Pyttman app. Run it with the shell client using `pyttman-cli dev <app_name>`, or add clients to `settings.py` and have your digital assistant app up in seconds.
+3. Start a project using the command `pyttman newapp <app_name>`
+4. You now have a template Pyttman app. Run it with the shell client using `pyttman dev <app_name>`, or add clients to `settings.py` and have your digital assistant app up in seconds.
 5. Consult the documentation for guidance on how to use Pyttman to its full potential by integrating your app with a chat service or your own website.
