@@ -1,5 +1,3 @@
-## This page is not finished yet - please check back soon to see the completed tutorial!
-
 # Quickstart
 
 Let's build something with Pyttman. In this quick start tutorial, we're building a digital assistant helping us checking the weather forecast for different locations.
