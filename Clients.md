@@ -107,7 +107,7 @@ Pyttman 1.1.4 comes pre-packaged with **two** clients:
 
 CLIENTS = [
 	{
-		"module": "pyttman.clients.builtin.cli.CliClient"
+		"class": "pyttman.clients.builtin.cli.CliClient"
 	}
 ]
 ```
@@ -188,7 +188,7 @@ CLIENTS = [
 
 > **Note!**  
 >
-> Remember to use the import reference in `settings.py` in the **module** field instead of the **DiscordClient** import reference, e.g. `myapp.client.MyCustomDiscordClient`
+> Remember to use the import reference in `settings.py` in the **class** field instead of the **DiscordClient** import reference, e.g. `myapp.client.MyCustomDiscordClient`
 
 
 
@@ -197,7 +197,7 @@ CLIENTS = [
 
 CLIENTS = [
 	{
-		"module": "pyttman.clients.community.discord.client.DiscordClient",
+		"class": "pyttman.clients.community.discord.client.DiscordClient",
 		"token": "TOKEN-FROM-DISCORD-DEV-PORTAL",
 		"guild": "GUILD-ID-FOR-YOUR-DISCORD-SERVER",
                 "message_startswith": "!",                # This is optional.
