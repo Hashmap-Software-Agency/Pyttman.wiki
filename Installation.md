@@ -3,7 +3,7 @@
 Installing Pyttman is done with the PIP package manager. 
 > Note! Pyttman requires Python 3.9.0 or higher. 
 
-> Tip! We recommend the user of a [virtual environment](https://virtualenv.pypa.io/en/latest/index.html) before proceeding with the steps below. 
+> Tip! We recommend the use of a [virtual environment](https://virtualenv.pypa.io/en/latest/index.html) before proceeding with the steps below. 
 
 
 1. Install it using pip: `pip install pyttman`
