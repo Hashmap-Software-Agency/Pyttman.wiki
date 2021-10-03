@@ -4,7 +4,7 @@ Welcome to the Pyttman Wiki! Here you'll find all available documentation and tu
 ***
 Get started
 * [Installation](https://github.com/dotchetter/Pyttman/wiki/Installation)
-
+* [Simple app tutorial](https://github.com/dotchetter/Pyttman/wiki/Tutorial)
 ***
 **Documentation**
 
