@@ -1,5 +1,8 @@
 Let's build something with Pyttman. In this quick start tutorial, we're building a digital assistant helping us checking the weather forecast for different locations.
 
+If you haven't already, start a project in your favourite editor/IDE and make sure Pyttman is installed in a virtual environment.
+Feel free to checkout the [installation guide here.](https://github.com/dotchetter/Pyttman/wiki/Installation)
+
 This will enable you to use our CLI tool `pyttman` globally in your terminal by simply running `pyttman`.
 As of Pyttman 1.1.5, it supports 3 commands:
 
