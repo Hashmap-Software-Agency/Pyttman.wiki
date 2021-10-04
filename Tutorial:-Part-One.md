@@ -113,3 +113,5 @@ In your terminal, run:
 
 You should now have a working Pyttman up and running, congratulations! 
 
+Check out [part two](https://github.com/dotchetter/Pyttman/wiki/Tutorial:-Part-Two) where we start looking deeper, and start planning our weather app.
+
