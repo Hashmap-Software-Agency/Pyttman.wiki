@@ -111,7 +111,5 @@ In your terminal, run:
 
 `pyttman dev pyttman_tutorial`
 
-You should now have a working Pyttman up and running, congratulations! 
-
-Check out [part two](https://github.com/dotchetter/Pyttman/wiki/Tutorial:-Part-Two) where we start looking deeper, and start planning our weather app.
+You should now have a working Pyttman up and running, congratulations! In the next part, we'll explore more how things work by poking around in the app. You can find [part two](https://github.com/dotchetter/Pyttman/wiki/Tutorial:-Part-Two) here.
 
