@@ -38,9 +38,9 @@ The directory created by `pyttman` contains a few files;
 
 ### The `settings.py` file
 
-This file is where you can alter the behavior of Pyttman for your app scope. 
+The settings file alter the behaviour of Pyttman for your app scope. 
 
-There are many ways to tweak the behavior of Pyttman, and all are done inside this file. Advanced users can choose very finely how their app is run, and basic users can rely on the default settings for the most part. 
+There are many ways to tweak the behaviour of Pyttman, and all are done inside this file. Advanced users can choose very finely how their app is run, and basic users can rely on the default settings for the most part. 
 
 For now, leave it be. 
 
