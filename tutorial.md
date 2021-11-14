@@ -1,4 +1,4 @@
-# Tutorial
+# Getting started - Tutorial
 
 Get started with Pyttman with our tutorial below. 
 > The tutorial isn't quite finished yet, we apologize for the inconvenience.
