@@ -11,4 +11,6 @@ Get started
 **Documentation**
 
 * [Client API](https://github.com/dotchetter/Pyttman/wiki/Clients)
+* [Middleware API](https://github.com/dotchetter/Pyttman/wiki/Middleware)
+
 ***
