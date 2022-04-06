@@ -23,7 +23,7 @@ The FirstMatchingRouter is also the first ever released router in Pyttman. We're
 Copy the path under `ROUTER_CLASS` and paste the following import reference in `ROUTER_CLASS` in the `settings.py` file in a Pyttman application:
 
 ```python
-MESSAGE_ROUTER = {
+MIDDLEWARE= {
     "ROUTER_CLASS": "pyttman.core.middleware.routing.FirstMatchingRouter",
     ... 
 ```
