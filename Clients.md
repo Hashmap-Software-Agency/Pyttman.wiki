@@ -1,4 +1,4 @@
-
+Pyttman version >= 1.2.1
 
 ## Client support and API
 
@@ -189,18 +189,81 @@ CLIENT = {
 > Remember to use the import reference in `settings.py` in the **class** field instead of the **DiscordClient** import reference, e.g. `myapp.client.MyCustomDiscordClient`
 
 
+## Important - Discord Intents
+With discord.py 2.0.0 being mandatory as of January 2023, the new `discord.Intent` class is a **mandatory** argument to pass to the discord client object. In short, discord Intents toggle feature flags which controls which parts of the Discord platform the bot has access to during runtime. 
+In order for Pyttman to work with Discord, the `content` property on message objects must be available; or routing can't function. 
+This means that the `message_content` intent **must** be set to `True` to use Discord with Pyttman. This intent is set to `False` by default as to not make passive decisions for developers - but an error is raised, informing you of this issue.
 
+You can read more about them in the official documentation here: https://discordpy.readthedocs.io/en/stable/api.html#discord.Intents
+
+**In Pyttman apps**, this is configured in `settings.py`. All you have to do to use the `discord.Intent` API is to configure them in the `CLIENT` scope in `settings.py`.
+
+You have to declare any intent which you want to override `False` for. To do that, simply add them in the `discord_intent_flags` list in `CLIENT` as the example below.
+
+Available intents:
+```
+* auto_moderation
+* auto_moderation_configuration
+* auto_moderation_execution
+* bans
+* dm_messages
+* dm_reactions
+* dm_typing
+* emojis
+* emojis_and_stickers
+* guild_messages
+* guild_reactions
+* guild_scheduled_events
+* guild_typing
+* guilds
+* integrations
+* invites
+* members
+* message_content
+* messages
+* presences
+* reactions
+* typing
+* value
+* voice_states
+* webhooks
+```
+
+#### A minimal configuration for a working Discord bot with a Pyttman app looks like this:
+
+```python
+CLIENT = {
+    "class": "pyttman.clients.community.discord.client.DiscordClient",
+    "token": "DISCORD_TOKEN",
+    "guild": "YOUR_DISCORD_GUILD_ID",
+    "discord_intent_flags": {
+        "message_content": True,     # You have to configure this to True, when creating a new project
+        # Optional intent flags are added here.
+    },
+}
+```
+
+#### Detailed configuration
 ```python
 # settings.py
 
 CLIENT = {
+
+    # Mandatory fields
     "class": "pyttman.clients.community.discord.client.DiscordClient",
     "token": "TOKEN-FROM-DISCORD-DEV-PORTAL",
     "guild": "GUILD-ID-FOR-YOUR-DISCORD-SERVER",
-    "message_startswith": "!",                 # This is optional.
-    "message_endswith": "?"                    # This is optional.
+    
+    # Here, only 'message_content' is set to True, which is required for Pyttman to function. This is `False` by defult in new projects.
+    "discord_intent_flags": {
+        "message_content": True
+    }, 
+
+    # Optional fields
+    "message_startswith": "!",  # Only messages starting with '!' are considered by the Pyttman app.
+    "message_endswith": "?"     # Only messages ending with '?' are considered by the Pyttman app.
 }
 ```
 
-
+Failing to set `message_content`
 
