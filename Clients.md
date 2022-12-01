@@ -265,5 +265,4 @@ CLIENT = {
 }
 ```
 
-Failing to set `message_content`
 
