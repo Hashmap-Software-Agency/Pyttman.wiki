@@ -248,20 +248,19 @@ CLIENT = {
 # settings.py
 
 CLIENT = {
-
-    # Mandatory fields
     "class": "pyttman.clients.community.discord.client.DiscordClient",
-    "token": "TOKEN-FROM-DISCORD-DEV-PORTAL",
-    "guild": "GUILD-ID-FOR-YOUR-DISCORD-SERVER",
-    
-    # Here, only 'message_content' is set to True, which is required for Pyttman to function. This is `False` by defult in new projects.
+    "token": "your-token-here",
+    "guild": 01234567890123456,
     "discord_intent_flags": {
-        "message_content": True
-    }, 
+        "dm_messages": True,
+        "message_content": True,
+    },
 
     # Optional fields
-    "message_startswith": "!",  # Only messages starting with '!' are considered by the Pyttman app.
-    "message_endswith": "?"     # Only messages ending with '?' are considered by the Pyttman app.
+    "message_startswith": "!",
+    # Only messages starting with '!' are considered by the Pyttman app.
+    "message_endswith": "?"
+    # Only messages ending with '?' are considered by the Pyttman app.
 }
 ```
 
